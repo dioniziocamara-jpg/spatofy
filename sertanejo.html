@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sertanejo-spatofy</title>
+    <link rel="stylesheet" href="generos.css">
+</head>
+<body>
+    <div id="cabecalho">
+    <a href="index.html">    <img src="Imagens/logo site.png" alt="logo do site spatofy"></a>
+        <div class="textos">
+            <h1>spatofy</h1>
+        </div>   
+    </div>
+
+    <div id="comeco">
+        <h1>Recomendações</h1>
+        <h2>
+          &#128014 SERTANEJO 
+        </h2>
+        <button onclick="recomendar()" >Aleatório</button>
+    </div>
+
+    <div class="container-musicas">
+        <a href="https://www.youtube.com/watch?v=ePjtnSPFWK8&list=RDePjtnSPFWK8&start_radio=1" target="_blank" class="musicas" >
+        <h1>Evidências</h1>
+        <p>Chitãozinho & Xororó</p></a>
+
+
+
+        <a href="https://www.youtube.com/watch?v=rCq4r2ct94U&list=RDrCq4r2ct94U&start_radio=1" target="_blank" class="musicas">
+        <h1>Pense em mimt</h1>
+        <p>Leandro e Leonardo</p></a>
+
+        <a href="https://www.youtube.com/watch?v=Be6ROem9ms8&list=RDBe6ROem9ms8&start_radio=1" target="_blank" class="musicas">
+        <h1> É o Amor </h1>
+        <p>Zezé Di Camargo & Luciano</p></a>
+    </div>
+
+    <div id="rodape">
+        <p>Desenvolvido por DIdi</p>
+
+    </div>
+
+   <script>
+        function recomendar (){
+const musicas = document.querySelectorAll('.musicas');
+const indice = Math.floor(Math.random() * musicas.length);
+const escolhida = musicas[indice];
+window.open(escolhida.href,'_blank');
+
+
+
+        }
+    </script>
+</body>
+</html>

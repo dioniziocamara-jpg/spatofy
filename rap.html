@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAP-spatofy</title>
+    <link rel="stylesheet" href="generos.css">
+</head>
+<body>
+    <div id="cabecalho">
+    <a href="index.html">    <img src="Imagens/logo site.png" alt="logo do site spatofy"></a>
+        <div class="textos">
+            <h1>spatofy</h1>
+        </div>   
+    </div>
+
+    <div id="comeco">
+        <h1>Recomendações</h1>
+        <h2>
+           &#127911 RAP 
+        </h2>
+        <button onclick="recomendar()">Aleatório</button>
+    </div>
+
+    <div class="container-musicas">
+        <a href="https://www.youtube.com/watch?v=_NxGTG_Cx5A&list=RD_NxGTG_Cx5A&start_radio=1"target="_blank" class="musicas">
+        <h1>Ride With Me</h1>
+        <p>J.I Bandz</p></a>
+
+
+
+        <a href="https://www.youtube.com/watch?v=GTFo0VKnNZY&list=RDGTFo0VKnNZY&start_radio=1" target="_blank" class="musicas">
+        <h1>Can't C Met</h1>
+        <p>2Pac</p></a>
+
+        <a href="https://www.youtube.com/watch?v=LVMHYzVS9Y4&list=RDLVMHYzVS9Y4&start_radio=1" target="_blank" class="musicas">
+        <h1>Rap do Minecraft</h1>
+        <p>Player Tauz</p></a>
+    </div>
+
+    <div id="rodape">
+        <p>Desenvolvido por DIdi</p>
+
+    </div>
+
+    <script>
+        function recomendar (){
+const musicas = document.querySelectorAll('.musicas');
+const indice = Math.floor(Math.random() * musicas.length);
+const escolhida = musicas[indice];
+window.open(escolhida.href,'_blank');
+
+
+
+        }
+    </script>
+</body>
+</html>

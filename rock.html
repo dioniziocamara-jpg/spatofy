@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-spatofy</title>
+    <link rel="stylesheet" href="generos.css">
+</head>
+<body>
+    <div id="cabecalho">
+    <a href="index.html">    <img src="Imagens/logo site.png" alt="logo do site spatofy"></a>
+        <div class="textos">
+            <h1>spatofy</h1>
+        </div>   
+    </div>
+
+    <div id="comeco">
+        <h1>Recomendações</h1>
+        <h2>
+           &#129304 ROCK 
+        </h2>
+        <button onclick="recomendar()" >Aleatório</button>
+    </div>
+
+    <div class="container-musicas">
+        <a href="https://www.youtube.com/watch?v=yvd-HnVI61U&list=RDyvd-HnVI61U&start_radio=1" target="_blank" class="musicas">
+        <h1>Shepherd Of Fire</h1>
+        <p>Avenged Sevenfolds</p></a>
+
+
+
+        <a href="https://www.youtube.com/watch?v=LYa_ReqRlcs&list=RDLYa_ReqRlcs&start_radio=1" target="_blank" class="musicas">
+        <h1>Take What You Want</h1>
+        <p>Post Malone ft. Ozzy Osbourne, Travis Scott</p></a>
+
+        <a href="https://www.youtube.com/watch?v=KCqjZIGKR0M&list=RDKCqjZIGKR0M&start_radio=1" target="_blank" class="musicas">
+        <h1>White Rabbit</h1>
+        <p>Egypt Central</p></a>
+    </div>
+
+    <div id="rodape">
+        <p>Desenvolvido por DIdi</p>
+
+    </div>
+
+   <script>
+        function recomendar (){
+const musicas = document.querySelectorAll('.musicas');
+const indice = Math.floor(Math.random() * musicas.length);
+const escolhida = musicas[indice];
+window.open(escolhida.href,'_blank');
+
+
+
+        }
+    </script>
+</body>
+</html>

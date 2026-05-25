@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    background-color: rgb(255, 246, 235);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+#cabecalho {
+    background-color: rgb(20, 20, 20);
+    color:rgb(255, 246, 235); 
+    padding: 16px;
+    box-shadow: 1px 1px 20px 1px gray;
+    background-image: linear-gradient(to right, rgb(20, 20, 20), rgb(255, 246, 235));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+#cabecalho img {
+    height: 120px;
+}
+#cabecalho h1 {
+    text-align: left;
+    margin-left: -25px;
+}
+#comeco {
+    margin-top: 50px;
+    text-align: center;
+    text-shadow: 2px 2px 4px grey;
+}
+#comeco h1 {
+    font-size: 22px;
+    text-decoration-line: underline;
+}
+#comeco h2 {
+    font-size: 34px;
+}
+#comeco button {
+    font-size: 17px;
+    padding: 6px;
+    border-radius: 6px;
+    color: black;
+    background-color: rgb(155, 155, 118);
+    box-shadow: 1px 1px 4px rgb(59, 59, 52);
+    cursor: pointer;
+}
+.musicas {
+width: 300px;
+height: 100px;
+text-align: center;
+border-radius: 13;
+box-shadow: 1px, 1px, 23px, 1px  rgb(155, 155, 118);
+background-image: linear-gradient(to right, rgb(59, 59, 52), rgb(255, 246, 235));
+transition: 0.3s;
+margin-top: 30px;
+text-decoration: none;
+color: rgb(155, 155, 118);
+display: block;
+text-shadow: 1px 1px 4px  rgb(59, 59, 52);
+}
+
+.musicas:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.container-musicas {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.musicas h1 {
+    font-size: 21px;
+    margin-bottom:  8px;
+     
+}
+
+.musicas p {
+    font-size: 18px;
+    margin-top: 5px;
+}
+#rodape {
+    text-align: center;
+    background-color: rgb(20, 20, 20);
+    padding: 12px;
+    color:  rgb(116, 115, 104);
+    box-shadow: 1px 1px 20px 1px rgb(160, 24, 24);
+    margin-top: auto;
+}
+a {
+    text-decoration: none;
+    display: flex;
+}
+ 
+@media (
+    max-width: 600px
+
+)
+{
+    .container-musicas {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    .musicas{
+        width: 90%;
+        height: auto;
+        margin: 0;
+    }
+    #rodape {
+        margin-top: 80px;
+    }
+}
